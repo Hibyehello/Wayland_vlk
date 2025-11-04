@@ -1,0 +1,3 @@
+[submodule "Ext/glm"]
+	path = Ext/glm
+	url = git@github.com:g-truc/glm.git
